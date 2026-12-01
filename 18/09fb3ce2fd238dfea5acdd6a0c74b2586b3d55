@@ -1,0 +1,7 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "1809fb3ce2fd238dfea5acdd6a0c74b2586b3d55",
+  "prompts": {}
+}
