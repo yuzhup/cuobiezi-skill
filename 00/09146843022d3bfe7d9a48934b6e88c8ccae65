@@ -1,0 +1,14 @@
+.bw/milestones.json
+  h_1dcaf127381c33 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "0009146843022d3bfe7d9a48934b6e88c8ccae65",
+  "prompts": {},
+  "humans": {
+    "h_1dcaf127381c33": {
+      "author": "z30026659 <zhuyu55@h-partners.com>"
+    }
+  }
+}
